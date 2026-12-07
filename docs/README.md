@@ -10,7 +10,8 @@ docs/
 ├── testing/          how it is verified
 ├── manual/           manuals for visitors, partners and operators (Portuguese)
 ├── image-prompts.md  content production: the photographic briefs
-└── grok/             content production: generating missing photographs
+├── grok/             content production: generating missing photographs
+└── prompts/          every demand made to the AI and what it delivered (Portuguese)
 ```
 
 ## Requirements
@@ -43,6 +44,12 @@ docs/
 | [Manual do visitante](manual/manual-do-visitante.md) | Anyone using the site: the map, the pages, walk mode, the contest, accessibility, privacy |
 | [Manual do parceiro](manual/manual-do-parceiro.md) | Partner establishments: what they get, exactly what to send, photo rules, offers, the contest |
 | [Manual de instalação e operação](manual/manual-de-instalacao.md) | Whoever installs, runs, updates content or presents it: installation, operation, troubleshooting, deployment |
+
+## AI usage record (Portuguese)
+
+| Document | Contents |
+| --- | --- |
+| [Registro dos prompts de IA](prompts/README.md) | Every demand made to the AI (Claude Code), verbatim and in order, each followed by the commits it produced; the Grok image prompts |
 
 ## Process and project
 

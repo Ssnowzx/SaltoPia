@@ -310,7 +310,8 @@ openspec status --change <nome>  # o que falta na change
 │   ├── testing/               ← plano de testes (29119-3) e relatório
 │   ├── manual/                ← manuais: visitante, parceiro, instalação e operação
 │   ├── image-prompts.md       ← briefs de imagem para o Grok
-│   └── grok/                  ← como gerar as fotos que faltam (manifesto não vai pro git)
+│   ├── grok/                  ← como gerar as fotos que faltam (manifesto não vai pro git)
+│   └── prompts/               ← cada demanda feita à IA e o que ela entregou (pedido do professor)
 ├── openspec/
 │   ├── config.yaml            ← contexto do projeto, lido pelos workflows
 │   ├── specs/                 ← specs vigentes (preenchidas ao arquivar changes)

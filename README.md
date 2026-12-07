@@ -25,7 +25,8 @@ name or colour is copied.
   (in Portuguese).
 
 The process is in [`CONTRIBUTING.md`](CONTRIBUTING.md), and the history in
-[`CHANGELOG.md`](CHANGELOG.md).
+[`CHANGELOG.md`](CHANGELOG.md). Every demand made to the AI, and what it delivered, is in
+[`docs/prompts/`](docs/prompts/README.md) (in Portuguese).
 
 ---
 
@@ -79,7 +80,8 @@ into `.next/types` during the build.
 │   ├── testing/               test plan and completion report
 │   ├── manual/                manuals: visitor, partner, installation and operation (pt-BR)
 │   ├── image-prompts.md       the photographic briefs behind every page image
-│   └── grok/                  how to generate missing photographs with Grok
+│   ├── grok/                  how to generate missing photographs with Grok
+│   └── prompts/               every demand made to the AI, and what it delivered (pt-BR)
 ├── CONTRIBUTING.md            the workflow: spec, code, test, document, commit
 ├── CHANGELOG.md               what changed, by date and OpenSpec change
 ├── openspec/                  the specs and the changes that built this, one per feature
